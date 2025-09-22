@@ -41,5 +41,5 @@ next-env.d.ts
 
 
 # KEY 
-/src/data/serviceAccountKey.json
-/src/data/test.json
+/src/firebase/serviceAccountKey.json
+/src/firebase/test.json
